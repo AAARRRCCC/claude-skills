@@ -1,0 +1,18 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "AAARRRCCC"
+  },
+  "metadata": {
+    "description": "AAARRRCCC's personal Claude Code skills & plugins — one place to bank and pull reusable tooling.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "council",
+      "source": "./plugins/council",
+      "description": "Interactive multi-model 'council' that debates a question across 7 distinct Claude models and curated personas, then renders a synthesized verdict.",
+      "version": "1.0.0"
+    }
+  ]
+}

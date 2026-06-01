@@ -1,0 +1,9 @@
+{
+  "name": "council",
+  "description": "Interactive '/council' skill: convene a multi-model council that debates a question across 7 distinct Claude models and curated personas (debate -> cross-examination -> multi-arbiter verdict -> synthesis). Bundles the council engine workflow.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AAARRRCCC"
+  },
+  "keywords": ["council", "debate", "multi-model", "workflow", "decision", "perspectives"]
+}
