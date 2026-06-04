@@ -1,0 +1,9 @@
+{
+  "name": "teach",
+  "description": "Interactive '/teach' skill: a Socratic teaching loop for any Claude Code session. Sources a session transcript, builds a concrete concept checklist, and quizzes you one item at a time — confirming mastery and updating the checklist live — until everything is locked in. Solo (quiz yourself) and teaching (--student) modes.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AAARRRCCC"
+  },
+  "keywords": ["teach", "learning", "socratic", "quiz", "session", "mastery", "review", "study"]
+}

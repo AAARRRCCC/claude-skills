@@ -12,6 +12,7 @@ AAARRRCCC's personal [Claude Code](https://claude.com/claude-code) **plugin mark
 
 ```
 /plugin install council@claude-skills
+/plugin install teach@claude-skills
 ```
 
 Update later with `/plugin marketplace update claude-skills` then re-install.
@@ -28,6 +29,16 @@ Interactive `/council` skill that convenes a multi-model council on any question
 
 The skill bundles its `council.js` engine workflow and resolves it portably via `CLAUDE_PLUGIN_ROOT`, so no machine-specific paths are required.
 
+### `teach`
+Interactive `/teach` skill — a **Socratic teaching loop** for any Claude Code session. Instead of summarizing what happened, it quizzes you until you've actually internalized it. The flow:
+
+1. Sources a session: searches `~/.claude/projects/` by topic, or loads a transcript/`.md` file directly.
+2. Builds a concrete concept checklist (the problem, the solution & why, broader context) at `sessions/teaching/YYYY-MM-DD-<slug>.md`.
+3. Quizzes you **one item at a time**, drilling into *why* decisions were made, and marks each `[x]` live as you confirm it.
+4. Won't declare "complete" until every item is locked in. Solo mode (quiz yourself) by default; `--student <name>` flips it into teaching mode to help you walk someone else through it.
+
+Original "Learn Quiz" prompt by Suzanne (Anthropic); skill adapted from [@alexknowshtml/claude-skills](https://github.com/alexknowshtml/claude-skills/blob/main/teach/SKILL.md).
+
 ## Repo layout
 
 ```
@@ -41,6 +52,11 @@ plugins/
       council/SKILL.md      # the /council skill
     workflows/
       council.js            # bundled engine workflow
+  teach/
+    .claude-plugin/
+      plugin.json           # plugin manifest
+    skills/
+      teach/SKILL.md        # the /teach skill
 ```
 
 ## Adding a new skill later

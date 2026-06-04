@@ -13,6 +13,12 @@
       "source": "./plugins/council",
       "description": "Interactive multi-model 'council' that debates a question across 7 distinct Claude models and curated personas, then renders a synthesized verdict.",
       "version": "1.0.0"
+    },
+    {
+      "name": "teach",
+      "source": "./plugins/teach",
+      "description": "Socratic teaching loop (/teach) for any Claude Code session: sources a transcript, builds a concept checklist, and quizzes you one item at a time until you've mastered what happened and why.",
+      "version": "1.0.0"
     }
   ]
 }
