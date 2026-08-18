@@ -17,6 +17,27 @@ AAARRRCCC's personal [Claude Code](https://claude.com/claude-code) **plugin mark
 
 Update later with `/plugin marketplace update claude-skills` then re-install.
 
+## New machine setup
+
+Everything globally useful in one pass:
+
+```
+/plugin marketplace add AAARRRCCC/claude-skills
+/plugin install bro@claude-skills
+/plugin install install-anti-slop@claude-skills
+/plugin install i-have-adhd@claude-skills
+/plugin install council@claude-skills
+/plugin install teach@claude-skills
+```
+
+External marketplaces also in daily use (not banked here):
+
+```
+/plugin marketplace add openai/codex-plugin-cc
+/plugin install codex@openai-codex
+/plugin install frontend-design@claude-plugins-official
+```
+
 ## Plugins
 
 ### `council`
@@ -39,6 +60,15 @@ Interactive `/teach` skill — a **Socratic teaching loop** for any Claude Code 
 
 Original "Learn Quiz" prompt by Suzanne (Anthropic); skill adapted from [@alexknowshtml/claude-skills](https://github.com/alexknowshtml/claude-skills/blob/main/teach/SKILL.md).
 
+### `bro`
+`/bro` — restate the assistant's last message in plain human language. No jargon, no bullet walls, just "explain it like one human talking to another."
+
+### `install-anti-slop`
+Installs and configures the generic (and optional Effect) anti-slop Oxlint plugins into a local TypeScript/JavaScript repo. The bundled rules are [dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop) by Dillon Mulroy; this plugin just packages them with an install skill.
+
+### `i-have-adhd`
+Shapes every response for an ADHD reader: lead with the next action, number multi-step work, restate state each turn, suppress tangents, make wins visible. Vendored from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (MIT, license included) so one marketplace covers a fresh machine.
+
 ## Repo layout
 
 ```
@@ -58,6 +88,14 @@ plugins/
     skills/
       teach/SKILL.md        # the /teach skill
 ```
+
+## Credits
+
+This repo collates tools I use; several are other people's work, banked here for easy setup:
+
+- `install-anti-slop` rules: [dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop) by Dillon Mulroy (MIT, license included).
+- `i-have-adhd`: [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) by Ayoub Ghriss (MIT, license included).
+- `teach`: original "Learn Quiz" prompt by Suzanne (Anthropic), adapted from [alexknowshtml/claude-skills](https://github.com/alexknowshtml/claude-skills).
 
 ## Adding a new skill later
 

@@ -1,0 +1,9 @@
+{
+  "name": "bro",
+  "description": "'/bro' — restate the assistant's last message in plain human language, with no jargon.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AAARRRCCC"
+  },
+  "keywords": ["plain-language", "restate", "simplify", "jargon"]
+}

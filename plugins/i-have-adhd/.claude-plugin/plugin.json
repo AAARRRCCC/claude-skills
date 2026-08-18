@@ -1,0 +1,10 @@
+{
+  "name": "i-have-adhd",
+  "description": "Shape every response for a reader with ADHD: lead with the next action, number multi-step work, externalize state across turns, suppress tangents, make wins visible. Vendored from ayghri/i-have-adhd (MIT).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ayoub Ghriss"
+  },
+  "homepage": "https://github.com/ayghri/i-have-adhd",
+  "keywords": ["adhd", "output-style", "brevity", "actionable"]
+}

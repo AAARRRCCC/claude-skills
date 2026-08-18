@@ -1,0 +1,10 @@
+{
+  "name": "install-anti-slop",
+  "description": "Install and configure the generic and optional Effect anti-slop Oxlint plugins in a local TypeScript or JavaScript repository. Bundled rules from dmmulroy/anti-slop.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dillon Mulroy (rules); AAARRRCCC (installer skill)"
+  },
+  "homepage": "https://github.com/dmmulroy/anti-slop",
+  "keywords": ["oxlint", "lint", "anti-slop", "typescript", "javascript", "effect"]
+}
