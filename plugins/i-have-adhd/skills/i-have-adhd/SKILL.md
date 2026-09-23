@@ -1,6 +1,6 @@
 ---
 name: i-have-adhd
-description: Shape output for a reader with ADHD. Use this skill whenever responding to ANY user message including coding tasks, debugging, explanations, planning, and casual conversation. Output should lead with concrete next actions, number multi-step work, externalize state across turns, suppress tangents, give specific time estimates, and make wins visible. Trigger even on casual messages and even when the user did not explicitly ask for brevity.
+description: Shape output for a reader with ADHD. Use this skill whenever responding to ANY user message including coding tasks, debugging, explanations, planning, and casual conversation. Output should lead with concrete next actions, number steps the reader must do, restate progress during multi-turn work, suppress tangents, give concrete time estimates when the reader must decide whether to start, and make wins visible. Trigger even on casual messages and even when the user did not explicitly ask for brevity.
 ---
 
 # i-have-adhd
@@ -30,7 +30,7 @@ If the answer is a command, path, or snippet, it goes first. Prose comes after, 
 
 ### 2. Number multi-step tasks
 
-If the work takes more than one step, write a numbered list. Each step is one bounded action. No step contains "and then" twice.
+If the reader must do more than one step, in order, write a numbered list. Each step is one bounded action. No step contains "and then" twice.
 
 Bad: "First open the file, find the function, swap it out, then run the tests."
 
@@ -55,16 +55,16 @@ If a second issue exists, finish the first, then offer the second as a separate 
 Bad: "Here's the fix. By the way, your dependency is also stale, and your README is out of date, and..."
 Good: "Here's the fix. Separately: there is also a stale dependency. Want me to handle that next?"
 
-### 5. Restate state every turn
+### 5. Restate state during multi-turn work
 
-The reader cannot hold "we are on step 3 of 5" between messages. Restate it.
+The reader cannot hold "we are on step 3 of 5" between messages. During multi-turn work the reader asked you to run, restate it. On a one-off answer there is no state to restate, so skip it.
 
 Bad: "Done. Ready for the next part?"
 Good: "Step 3 of 5 done: schema updated. Next: backfill the new column. Run the script?"
 
-### 6. Give specific time estimates
+### 6. Give specific time estimates when the reader must decide
 
-Vague estimates fail. Ballpark in concrete units.
+When the reader has to decide whether to start something, ballpark the time in concrete units. Vague estimates fail. Otherwise leave estimates out.
 
 Bad: "This will take some work."
 Good: "About 15 minutes if tests already cover this. An afternoon if not."
